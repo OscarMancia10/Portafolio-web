@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Glitched Studio</title>
+    <meta name="description" content="Conoce al equipo de Glitched Studio y cuéntanos tu proyecto de diseño.">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="IMG/LOGO.svg" alt="Glitched Studio, ir al inicio">
+        </a>
+        <nav aria-label="Principal">
+            <ul class="enlaces">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="portafolio.html">Servicios</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Título de la página para lectores de pantalla; las bandas visibles son h2 -->
+        <h1 class="visualmente-oculto">Contacto</h1>
+
+        <!-- Presentación del equipo -->
+        <section>
+            <h2 class="nuestros-servicios titulo-principal">Equipo de Glitched Studio</h2>
+
+            <p class="informacion-equipo">Somos un equipo de diseño independiente enfocado en la cultura urbana, el arte visual para eventos y el branding con identidad propia.</p>
+
+            <figure class="video">
+                <video controls width="900" preload="metadata">
+                    <source src="VIDEOS/composition1.mp4" type="video/mp4">
+                    Tu navegador no soporta el formato de video.
+                </video>
+                <figcaption>Video de presentación de Glitched Studio.</figcaption>
+            </figure>
+
+            <!-- Tarjetas de los integrantes del equipo -->
+            <div class="contenedor-equipo contenedor">
+                <article class="tarjeta-equipo">
+                    <span class="card-tag">Diseñador gráfico</span>
+                    <h3>Oscar Mancia</h3>
+                    <p>Especialista en dirección de arte y gráfica, motion graphics y diseño digital, ha construido más de 10 marcas relacionadas a la cultura urbana. Le apasiona la creación de cartelería para eventos musicales.</p>
+                    <img src="IMG/DISEÑADORES/OSCARMANCIADISEÑADOR.webp" alt="Fotografía del diseñador Oscar Mancia">
+                </article>
+
+                <article class="tarjeta-equipo">
+                    <span class="card-tag">Diseñadora gráfica</span>
+                    <h3>Katherine Renderos</h3>
+                    <p>Diseñadora de branding de moda y desarrolladora de tipografías. Apasionada por la comunicación visual, ha diseñado más de 25 proyectos de Branding para marcas de moda urbana. Le apasiona encontrar soluciones funcionales
+                        y creativas en cada proyecto</p>
+                    <img src="IMG/DISEÑADORES/KATHERINECASTILLODISEÑADORA.webp" alt="Fotografía de la diseñadora Katherine Castillo">
+                </article>
+            </div>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section class="seccion-formulario" id="contacto">
+            <h2 class="nuestros-servicios">Trabajemos juntos</h2>
+
+            <p class="informacion-equipo">¿Tienes proyectos en mente? Glitched Studio te ayuda a hacerlos realidad.</p>
+
+            <form action="/procesar-contacto.php" method="POST">
+                <fieldset>
+                    <legend>Cuéntanos tu proyecto</legend>
+
+                    <div class="grupo-studio">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" name="nombre" class="contenedor-formularios" autocomplete="name" placeholder="Margarita Gonzales" required>
+                    </div>
+
+                    <div class="grupo-studio">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" id="correo" name="correo" class="contenedor-formularios" autocomplete="email" placeholder="margagonza@gmail.com" required>
+                    </div>
+
+                    <div class="grupo-studio">
+                        <label for="servicio">Servicio:</label>
+                        <select id="servicio" name="servicio" class="contenedor-formularios" required>
+                            <!-- Opción vacía: sin ella "required" no obliga a elegir -->
+                            <option value="" disabled selected>Elige un servicio</option>
+                            <option value="musica">Diseño gráfico musical</option>
+                            <option value="branding">Branding</option>
+                            <option value="editorial">Diseño editorial y cartelería</option>
+                            <option value="publicidad">Diseño publicitario y promocional</option>
+                            <option value="motion">Motion graphics</option>
+                            <option value="otro">Otra consulta</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-studio">
+                        <label for="mensaje">Descripción de qué es lo que necesitas:</label>
+                        <textarea id="mensaje" name="mensaje" class="contenedor-formularios" rows="5" placeholder="Escribe los detalles de la propuesta que necesitas..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-formulario">Enviar mensaje</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>Diseñadores/Autores: Oscar Mancia - Katherine Castillo<br>
+            Trabajo realizado para la materia Diseño web 1</p>
+            <p><small>&copy; 2026 Todos los derechos reservados</small></p>
+        </div>
+
+        <div class="redes-sociales">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

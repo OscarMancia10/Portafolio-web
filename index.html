@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Glitched Studio</title>
+    <meta name="description" content="Glitched Studio es un estudio de diseño independiente especializado en branding, cartelería, diseño gráfico musical y motion graphics.">
+    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="IMG/LOGO.svg" alt="Glitched Studio, ir al inicio">
+        </a>
+        <nav aria-label="Principal">
+            <ul class="enlaces">
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="portafolio.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Portada (hero) -->
+        <section class="hero">
+            <div class="hero-container">
+
+                <!-- Columna de texto -->
+                <div class="hero-content">
+                    <h1 class="hero-title">Diseños que <span class="highlight">rompen</span> las reglas</h1>
+                    <p class="hero-description">
+                        En Glitched creemos que en la distorsión y en lo inesperado nace la verdadera creatividad. Nos especializamos en dar vida a marcas, ideas y proyectos complejos mediante narrativa visual y motion graphics de vanguardia.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="contacto.html#contacto" class="btn btn-primary">Contacto</a>
+                        <a href="portafolio.html#portafolio" class="btn btn-secondary">Portafolio</a>
+                    </div>
+                </div>
+
+                <!-- Columna de imágenes: la secundaria se superpone a la principal -->
+                <div class="hero-images">
+                    <img src="IMG/PROYECTOS/IMAGEN-HERO-2.webp" alt="Trabajo cartel realizado por Glitched studio" class="img-main">
+                    <img src="IMG/PROYECTOS/IMAGEN-HERO.webp" alt="Logofolio-Glitched" class="img-secondary">
+                </div>
+            </div>
+        </section>
+
+        <!-- Cinta decorativa: el contenido se repite dos veces para que el bucle sea continuo.
+             aria-hidden evita que los lectores de pantalla la lean. -->
+        <div class="marquee-container" aria-hidden="true">
+            <div class="marquee-content">
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+            </div>
+            <div class="marquee-content">
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+                <span>Glitched Studio</span> <span>+</span>
+            </div>
+        </div>
+
+        <!-- Trabajos recientes -->
+        <section>
+            <h2 class="nuestros-servicios">Trabajos recientes</h2>
+            <ul class="portfolio-grid contenedor" role="list">
+                <li class="project-card">
+                    <span class="card-tag">Diseño de cartelería</span>
+                    <h3>Cartelería</h3>
+                    <p>Diseño de cartelería para festival musical "MI GENTE"</p>
+                </li>
+
+                <li class="project-card">
+                    <span class="card-tag">Branding</span>
+                    <h3>Branding para Streetflow</h3>
+                    <p>Identidad visual para marca "Streetflow"</p>
+                </li>
+
+                <li class="project-card">
+                    <span class="card-tag">Diseño musical</span>
+                    <h3>Portada para álbum "Vida"</h3>
+                    <p>Diseño de la portada del álbum titulado "Vida" del artista Carlos Andorra</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Proyectos destacados -->
+        <section>
+            <h2 class="nuestros-servicios">Proyectos destacados</h2>
+            <ul class="portfolio-grid contenedor" role="list">
+                <li class="destaca-card">
+                    <span class="card-tag2">Branding</span>
+                    <h3>Marca NEON</h3>
+                    <p>Identidad visual para marca NEON</p>
+                    <img src="IMG/PROYECTOS/BRANDING-IMG.webp" alt="Proyecto de identidad visual de la marca urbana NEON">
+                </li>
+
+                <li class="destaca-card">
+                    <span class="card-tag2">Moda</span>
+                    <h3>Marca FLOW COST</h3>
+                    <p>Diseño para productos de la marca FLOW COST</p>
+                    <img src="IMG/PROYECTOS/MODA-URBANA.jpg" alt="Proyecto de diseño de productos para la marca FLOW COST">
+                </li>
+
+                <li class="destaca-card">
+                    <span class="card-tag2">Eventos</span>
+                    <h3>EMA FESTIVAL</h3>
+                    <p>Cartelería para el evento musical "EMA FESTIVAL"</p>
+                    <img src="IMG/PROYECTOS/MUSICAL-POSTER.webp" alt="Proyecto de cartelería para el festival musical EMA">
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>Diseñadores/Autores: Oscar Mancia - Katherine Castillo<br>
+            Trabajo realizado para la materia Diseño web 1</p>
+            <p><small>&copy; 2026 Todos los derechos reservados</small></p>
+        </div>
+
+        <div class="redes-sociales">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
